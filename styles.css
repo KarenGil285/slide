@@ -5,6 +5,7 @@ body {
     justify-content: center;
     align-items: center;
     height: 100vh;
+    gap: 10px;
 }
 
 .contenedor {
@@ -25,8 +26,10 @@ input[type="range"] {
     width: 300px;
     padding: 30px;
     height: ;
-    border: 2px solid  #333;
-    font-size: 18px;
+    background-color:rgb(139, 233, 233);
+    border-radius: 10px;
+    font-size: 27px;
+    text-align:center;
     font-weight: bold;
     color: #333;
     box-shadow: 0 4px 12px rgba(0,0,0,0.1);
